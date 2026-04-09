@@ -9,6 +9,10 @@
   </a>
 </p>
 
+<p align="center">
+  <em>Accepted by ACL 2025 Findings</em>
+</p>
+
 ![Pipeline Overview](assets/Figure2_pipeline.png)
 
 This repository contains the official implementation for the paper **"Logical Phase Transitions: Understanding Collapse in LLM Logical Reasoning"**. 🧠
