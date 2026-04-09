@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <em>Accepted by ACL 2025 Findings</em>
+  <em>Accepted by ACL 2026 Main</em>
 </p>
 
 ![Pipeline Overview](assets/Figure2_pipeline.png)
